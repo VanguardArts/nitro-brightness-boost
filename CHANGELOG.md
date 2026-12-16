@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+
+- Prevent multiple app instances from creating duplicate tray icons.
+- Credit Vanguard Arts SRL and align the README with the project format.
+
 ## 0.2.1
 
 - Add a custom sun-and-slider app icon to the system tray and Linux application launcher.
