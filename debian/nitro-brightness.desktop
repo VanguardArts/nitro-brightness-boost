@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Nitro Brightness Boost
+Comment=Software brightness boost for KDE Plasma Wayland
+Exec=/usr/bin/nitro-brightness
+TryExec=/usr/bin/nitro-brightness
+Icon=display-brightness-high
+Terminal=false
+Type=Application
+Categories=Settings;HardwareSettings;

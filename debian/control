@@ -1,0 +1,11 @@
+Package: nitro-brightness
+Version: 0.2.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Local user <local@localhost>
+Depends: python3 (>= 3.10), python3-pyqt6, libkscreen-bin
+Description: software brightness boost for KDE Plasma Wayland
+ A tray utility that applies a per-display ICC tone curve through KScreen
+ to make midtones appear brighter when the hardware backlight is at its limit.
+ The adjustment changes the image signal and can reduce color accuracy.
