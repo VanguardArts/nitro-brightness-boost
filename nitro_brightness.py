@@ -12,7 +12,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from PyQt6.QtCore import Qt, QTimer
+from PyQt6.QtCore import QLockFile, Qt, QTimer
 from PyQt6.QtGui import QAction, QIcon
 from PyQt6.QtWidgets import (
     QApplication,
@@ -438,6 +438,12 @@ def main() -> int:
     parser.add_argument("--boost", type=int, default=32, help=argparse.SUPPRESS)
     args = parser.parse_args()
     preview = args.preview or bool(args.screenshot)
+    instance_lock = None
+    if not preview:
+        CONFIG_DIR.mkdir(parents=True, exist_ok=True)
+        instance_lock = QLockFile(str(CONFIG_DIR / "instance.lock"))
+        if not instance_lock.tryLock(0):
+            return 0
     app = QApplication([sys.argv[0]])
     app.setApplicationName(APP_NAME)
     app.setQuitOnLastWindowClosed(False)
