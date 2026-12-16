@@ -1,7 +1,7 @@
 # Nitro Brightness Boost
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/release-v0.2.1-brightgreen)](https://github.com/VanguardArts/nitro-brightness-boost/releases)
+[![Release](https://img.shields.io/badge/release-v0.2.2-brightgreen)](https://github.com/VanguardArts/nitro-brightness-boost/releases)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-lightgrey)](https://github.com/VanguardArts/nitro-brightness-boost)
 
 **Push your screen's software brightness past 100%.** Nitro Brightness Boost adds a tray slider for brighter midtones when the panel backlight is already at its maximum.
@@ -34,7 +34,7 @@ Other Linux desktop environments and HDR modes are not supported yet. On Windows
 Download the latest `nitro-brightness_*_all.deb` from [Releases](https://github.com/VanguardArts/nitro-brightness-boost/releases/latest), then install it:
 
 ```bash
-sudo apt install ./nitro-brightness_0.2.1-1_all.deb
+sudo apt install ./nitro-brightness_0.2.2-1_all.deb
 ```
 
 Launch **Nitro Brightness Boost** from the app menu, or run `nitro-brightness`. Move the slider to raise the software boost. Choose **Restore original display settings** to undo it.
