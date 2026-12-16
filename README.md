@@ -1,7 +1,7 @@
 # Nitro Brightness Boost
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/release-v0.2.2-brightgreen)](https://github.com/VanguardArts/nitro-brightness-boost/releases)
+[![Release](https://img.shields.io/github/v/release/VanguardArts/nitro-brightness-boost)](https://github.com/VanguardArts/nitro-brightness-boost/releases)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-lightgrey)](https://github.com/VanguardArts/nitro-brightness-boost)
 
 **Push your screen's software brightness past 100%.** Nitro Brightness Boost adds a tray slider for brighter midtones when the panel backlight is already at its maximum.
@@ -59,6 +59,18 @@ python -m pip install PyQt6
 python nitro_brightness.py
 ```
 
+## Uninstall
+
+First choose **Restore original display settings** in the app, then quit it.
+
+| Platform | Remove the app | Saved settings |
+| --- | --- | --- |
+| Debian / Ubuntu (`.deb`) | `sudo apt remove nitro-brightness` | `~/.config/nitro-brightness` and `~/.local/share/nitro-brightness` |
+| Windows | Delete `NitroBrightnessBoost.exe` (there is no installer) | `%APPDATA%\NitroBrightnessBoost` and `%LOCALAPPDATA%\NitroBrightnessBoost` |
+
+The settings folders hold only the boost level and display state, and are safe
+to delete once the display has been restored.
+
 ## Build packages
 
 Build the Debian package on a Debian or Ubuntu system:
@@ -82,9 +94,11 @@ Contributions and bug reports are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## License
 
-MIT © 2026 Vanguard Arts SRL — see [LICENSE](LICENSE).
+[MIT](LICENSE) © 2026 [Vanguard Arts SRL](https://vanguardarts.vip/).
 
 ## Vanguard Arts
 
+Nitro Brightness Boost is made by **Vanguard Arts SRL**.
+
 - **Website:** https://vanguardarts.vip/
-- **Support:** [https://vanguardarts.vip/contact](https://vanguardarts.vip/contact)
+- **Contact and support:** https://vanguardarts.vip/contact
