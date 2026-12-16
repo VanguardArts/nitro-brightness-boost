@@ -40,6 +40,11 @@ else:
 STATE_FILE = CONFIG_DIR / "state.json"
 
 
+def resource_path(name: str) -> Path:
+    base = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
+    return base / "assets" / name
+
+
 def fixed(value: float) -> bytes:
     return struct.pack(">i", round(value * 65536))
 
@@ -449,7 +454,10 @@ def main() -> int:
         window.show()
         return app.exec()
 
-    tray = QSystemTrayIcon(QIcon.fromTheme("display-brightness-high"), app)
+    tray_icon = QIcon.fromTheme("nitro-brightness")
+    if tray_icon.isNull():
+        tray_icon = QIcon(str(resource_path("nitro-brightness.png")))
+    tray = QSystemTrayIcon(tray_icon, app)
     if tray.icon().isNull():
         from PyQt6.QtWidgets import QStyle
 

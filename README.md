@@ -2,6 +2,8 @@
 
 **Push your screen's software brightness past 100%.** Nitro Brightness Boost adds a tray slider for brighter midtones when the panel backlight is already at its maximum.
 
+<img src="assets/nitro-brightness.png" alt="Nitro Brightness Boost app icon" width="128">
+
 ![Nitro Brightness Boost window with the software boost slider](screenshots/brightness-boost.png)
 
 Software boosting remaps the display signal. It cannot make a panel emit more physical light, and stronger settings can wash out colors or lose detail in highlights.
@@ -20,7 +22,7 @@ Other Linux desktop environments and HDR modes are not supported yet. On Windows
 Download the latest `nitro-brightness_*_all.deb` from [Releases](https://github.com/VanguardArts/nitro-brightness-boost/releases/latest), then install it:
 
 ```bash
-sudo apt install ./nitro-brightness_0.2.0-1_all.deb
+sudo apt install ./nitro-brightness_0.2.1-1_all.deb
 ```
 
 Launch **Nitro Brightness Boost** from the app menu, or run `nitro-brightness`. Move the slider to raise the software boost. Choose **Restore original display settings** to undo it.
@@ -57,7 +59,7 @@ Build a Windows executable on Windows:
 
 ```powershell
 py -m pip install PyQt6 pyinstaller
-pyinstaller --noconfirm --clean --onefile --windowed --name NitroBrightnessBoost nitro_brightness.py
+pyinstaller --noconfirm --clean --onefile --windowed --name NitroBrightnessBoost --icon assets/nitro-brightness.ico --add-data "assets/nitro-brightness.png;assets" nitro_brightness.py
 ```
 
 Tagged GitHub releases build and attach both packages automatically.

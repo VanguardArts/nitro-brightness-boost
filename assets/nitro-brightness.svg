@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="45" x2="440" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172b63"/>
+      <stop offset=".52" stop-color="#111936"/>
+      <stop offset="1" stop-color="#090d1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 177 -177 0 256 229)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42e8ff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#42e8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="162" y1="100" x2="348" y2="347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#91f8ff"/>
+      <stop offset="1" stop-color="#45bfff"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(111 112 -112 111 220 188)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff7c0"/>
+      <stop offset=".45" stop-color="#ffe27a"/>
+      <stop offset="1" stop-color="#ff9e59"/>
+    </radialGradient>
+    <linearGradient id="track" x1="98" y1="418" x2="415" y2="418" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38d9ff"/>
+      <stop offset="1" stop-color="#797aff"/>
+    </linearGradient>
+    <filter id="soft-glow" x="85" y="58" width="342" height="342" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="124" fill="url(#bg)"/>
+  <circle cx="256" cy="230" r="171" fill="url(#glow)"/>
+  <path d="M256 84v34M256 342v34M110 230h34M368 230h34M153 127l24 24M335 309l24 24M359 127l-24 24M177 309l-24 24" stroke="url(#ray)" stroke-linecap="round" stroke-width="19"/>
+  <circle cx="256" cy="230" r="98" fill="#67eaff" opacity=".48" filter="url(#soft-glow)"/>
+  <circle cx="256" cy="230" r="78" fill="url(#sun)"/>
+  <path d="M215 237c11-29 31-47 60-55-8 29-26 49-55 60-9 3-13 3-16 0 0-2 5-4 11-5Z" fill="#fff" opacity=".56"/>
+  <rect x="94" y="407" width="324" height="22" rx="11" fill="#d9e8ff" fill-opacity=".17"/>
+  <rect x="94" y="407" width="247" height="22" rx="11" fill="url(#track)"/>
+  <circle cx="341" cy="418" r="24" fill="#f7fbff"/>
+  <circle cx="341" cy="418" r="15" fill="#ffffff"/>
+  <circle cx="414" cy="96" r="5" fill="#9cf4ff" opacity=".65"/>
+  <circle cx="100" cy="314" r="4" fill="#92a9ff" opacity=".6"/>
+</svg>

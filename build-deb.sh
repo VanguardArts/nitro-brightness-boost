@@ -2,12 +2,14 @@
 set -euo pipefail
 
 source_dir="$(cd -- "$(dirname -- "$0")" && pwd)"
-version="0.2.0-1"
+version="0.2.1-1"
 package="nitro-brightness"
 stage="$(mktemp -d)"
 trap 'rm -rf "$stage"' EXIT
 
 install -Dm644 "$source_dir/nitro_brightness.py" "$stage/usr/lib/nitro-brightness/nitro_brightness.py"
+install -Dm644 "$source_dir/assets/nitro-brightness.png" "$stage/usr/lib/nitro-brightness/assets/nitro-brightness.png"
+install -Dm644 "$source_dir/assets/nitro-brightness.svg" "$stage/usr/share/icons/hicolor/scalable/apps/nitro-brightness.svg"
 install -Dm644 "$source_dir/README.md" "$stage/usr/share/doc/nitro-brightness/README.md"
 install -Dm644 "$source_dir/copyright" "$stage/usr/share/doc/nitro-brightness/copyright"
 install -Dm755 "$source_dir/debian/nitro-brightness" "$stage/usr/bin/nitro-brightness"
