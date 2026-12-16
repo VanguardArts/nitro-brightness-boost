@@ -2,7 +2,7 @@
 set -euo pipefail
 
 source_dir="$(cd -- "$(dirname -- "$0")" && pwd)"
-version="0.2.1-1"
+version="0.2.2-1"
 package="nitro-brightness"
 stage="$(mktemp -d)"
 trap 'rm -rf "$stage"' EXIT
