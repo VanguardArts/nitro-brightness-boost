@@ -1,14 +1,26 @@
 # Nitro Brightness Boost
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v0.2.1-brightgreen)](https://github.com/VanguardArts/nitro-brightness-boost/releases)
+[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-lightgrey)](https://github.com/VanguardArts/nitro-brightness-boost)
+
 **Push your screen's software brightness past 100%.** Nitro Brightness Boost adds a tray slider for brighter midtones when the panel backlight is already at its maximum.
 
-<img src="assets/nitro-brightness.png" alt="Nitro Brightness Boost app icon" width="128">
+Only one app instance runs at a time, so repeated launches do not add duplicate tray icons.
 
-![Nitro Brightness Boost window with the software boost slider](screenshots/brightness-boost.png)
+<p align="center">
+  <img src="assets/nitro-brightness.png" alt="Nitro Brightness Boost app icon" width="128">
+</p>
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/brightness-boost.png" alt="Nitro Brightness Boost window with the software boost slider" width="70%">
+</p>
 
 Software boosting remaps the display signal. It cannot make a panel emit more physical light, and stronger settings can wash out colors or lose detail in highlights.
 
-## Platforms
+## Supported displays
 
 | Platform | Method | Requirements |
 | --- | --- | --- |
@@ -64,6 +76,15 @@ pyinstaller --noconfirm --clean --onefile --windowed --name NitroBrightnessBoost
 
 Tagged GitHub releases build and attach both packages automatically.
 
-## Development
+## Contributing
 
-Contributions and bug reports are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). The project is MIT licensed; see [LICENSE](LICENSE).
+Contributions and bug reports are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT © 2026 Vanguard Arts SRL — see [LICENSE](LICENSE).
+
+## Vanguard Arts
+
+- **Website:** https://vanguardarts.vip/
+- **Support:** [https://vanguardarts.vip/contact](https://vanguardarts.vip/contact)
