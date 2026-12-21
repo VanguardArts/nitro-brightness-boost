@@ -15,8 +15,22 @@ Only one app instance runs at a time, so repeated launches do not add duplicate 
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/brightness-boost.png" alt="Nitro Brightness Boost window with the software boost slider" width="70%">
+  <img src="docs/screenshots/main-window.png" alt="Nitro Brightness Boost window with the software boost slider at 32%" width="452">
 </p>
+
+Pick a display, then drag the slider. The label shows the boost and the tone curve it applies.
+
+| No boost (0%) | Maximum boost (60%) |
+| --- | --- |
+| <img src="docs/screenshots/no-boost.png" alt="Slider at 0%, tone curve 1.00×" width="400"> | <img src="docs/screenshots/maximum-boost.png" alt="Slider at 60%, tone curve 1.60×" width="400"> |
+
+The app lives in the system tray. Click the icon to open the slider, or right-click it to open the window or quit.
+
+<p align="center">
+  <img src="docs/screenshots/tray-menu.png" alt="Tray menu with Brightness boost and Quit entries" width="153">
+</p>
+
+<sub>Captured on KDE Plasma 6 with a dark theme, in the app's preview mode, which shows a sample display and leaves the real screen unchanged. On Windows the window uses the native Windows style.</sub>
 
 Software boosting remaps the display signal. It cannot make a panel emit more physical light, and stronger settings can wash out colors or lose detail in highlights.
 
